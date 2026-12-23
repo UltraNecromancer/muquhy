@@ -1,0 +1,28 @@
+{
+  "name": "@indoraxx/smartdooit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts"
+    },
+    "./integration": {
+      "types": "./src/integration.tsx",
+      "import": "./src/integration.tsx"
+    },
+    "./api": {
+      "types": "./src/api/client.ts",
+      "import": "./src/api/client.ts"
+    }
+  },
+  "dependencies": {
+    "@zxing/browser": "^0.2.1",
+    "viem": "2.58.10"
+  },
+  "peerDependencies": {
+    "@dynamic-labs/sdk-react-core": "^5.22.0",
+    "react": "^19.0.0"
+  }
+}
